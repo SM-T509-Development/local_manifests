@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="SM-T509-Development"
+            fetch="https://github.com/SM-T509-Development"
+            revision="lineage-21.0" />
+
+    <remote name="los"
+            fetch="https://github.com/LineageOS"
+            revision="lineage-21.0" />
+
+    <!-- device/ -->
+        <!-- samsung/ -->
+        <project path="device/samsung/gta4lve" name="android_device_samsung_gta4lve" remote="SM-T509-Development" />
+
+    <!-- hardware/ -->
+        <!-- samsung/ -->
+        <project path="hardware/samsung" name="android_hardware_samsung" remote="los" />
+
+    <!-- kernel/ -->
+        <!-- samsung -->
+        <project path="kernel/samsung/gta4lve" name="android_kernel_samsung_gta4lve" remote="SM-T509-Development" />
+
+    <!-- vendor/ -->
+        <!-- samsung/ -->
+        <project path="vendor/samsung/gta4lve" name="proprietary_vendor_samsung_gta4lve" remote="SM-T509-Development" />
+</manifest>
